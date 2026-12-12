@@ -1,5 +1,10 @@
 # Process Pilot
 
+> [!IMPORTANT]
+> This repository is no longer maintained. Its replacement is the `bpmn` gem in
+> [workflow-kit](https://github.com/connectedbits/workflow-kit), alongside the `dmn` and `feel`
+> gems, where all development continues.
+
 Process Pilot is a workflow gem for Rails applications based on the [bpmn](https://www.bpmn.org) standard. It executes business processes and rules defined in a [modeler](https://camunda.com/download/modeler/).
 
 ## Usage
